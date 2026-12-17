@@ -1,0 +1,23 @@
+## Android / Gradle
+.gradle/
+**/build/
+local.properties
+*.iml
+.idea/
+
+## Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+## Node / Remotion
+node_modules/
+video/out/
+
+## Secrets and local device data
+*.keystore
+*.jks
+secrets.*
+private-config.*
